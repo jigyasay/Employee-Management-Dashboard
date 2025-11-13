@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Management Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>👩‍💼 Employee Management Dashboard</h1>
+
+    <div class="form-section">
+      <input type="text" id="empName" placeholder="Employee Name">
+      <input type="text" id="empDept" placeholder="Department">
+      <input type="text" id="empRole" placeholder="Role">
+      <button id="addBtn">Add Employee</button>
+    </div>
+
+    <div class="search-section">
+      <input type="text" id="searchInput" placeholder="Search by department or role...">
+    </div>
+
+    <table id="empTable">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Department</th>
+          <th>Role</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
